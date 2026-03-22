@@ -16,7 +16,7 @@ A small collection of scripts I use for automation and input control.
   Records WASD / arrow key inputs.
 
 - **[Left-Click-Toggle](https://github.com/bhnanaz/ahk-scripts/blob/main/Left-Click-Toggle)**  
-  Toggles continuous left mouse clicking.
+  Toggles left mouse being held down.
 
 - **[Spam-Any-Key](https://github.com/bhnanaz/ahk-scripts/blob/main/Spam-Any-Key)**  
   Repeatedly presses any selected key.
