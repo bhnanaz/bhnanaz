@@ -1,6 +1,6 @@
 ## Useful AutoHotkey Scripts
 
-A small collection of scripts I use for automation and input control.
+A small collection of AHK v1 scripts I use for automation and input control.
 
 ---
 
@@ -20,3 +20,6 @@ A small collection of scripts I use for automation and input control.
 
 - **[Spam-Any-Key](https://github.com/bhnanaz/ahk-scripts/blob/main/Spam-Any-Key)**  
   Repeatedly presses any selected key.
+
+- **[Basic-Key-Remapper](https://github.com/bhnanaz/ahk-scripts/blob/main/Basic-Key-Remapper)**  
+  Press "Add Key", press the key to add, click its new button, then press the remap key.
