@@ -23,3 +23,6 @@ A small collection of AHK v1 scripts I use for automation and input control.
 
 - **[Basic-Key-Remapper](https://github.com/bhnanaz/ahk-scripts/blob/main/Basic-Key-Remapper)**  
   Press "Add Key", press the key to add, click its new button, then press the remap key.
+
+- **[Counter](https://github.com/bhnanaz/ahk-scripts/blob/main/Counter)**  
+ Create a simple counter with increase, decrease and reset buttons.
